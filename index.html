@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Социально-экономическая жизнь в эпоху Аштарханидов</title>
+  <link rel="shortcut icon" href="img/ico.png" type="images/png">
+  <style>
+    :root{
+      --bg:#0f1b2b;        /* фон страницы */
+      --card:#13243a;      /* фон карточек/контейнера */
+      --text:#eaf0f8;      /* основной текст */
+      --muted:#b7c3d6;     /* подписи/вторичный текст */
+      --gold:#d4af37;      /* акцент */
+      --shadow:0 8px 22px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin:0; padding:0;
+      background:url('./img/BG.png') no-repeat center/cover fixed;
+      background-color:var(--bg);
+      color:var(--text);
+    }
+    header{
+      background-color:var(--bg);
+      color:#fff;
+      padding:20px; text-align:center; margin-bottom:20px;
+      border-bottom:1px solid rgba(212,175,55,.35);
+    }
+    header img{ width:65px; margin-right:10px; vertical-align:middle; }
+    header h1{ display:inline-block; font-size:24px; margin:0; }
+
+    .container{
+      padding:20px; max-width:900px; margin:0 auto;
+      background:var(--card); border-radius:10px; box-shadow:var(--shadow);
+      animation:slideIn 1s ease-in-out;
+    }
+    p{ font-size:18px; color:var(--text); }
+    ul{ margin-left:20px; font-size:18px; color:var(--text); }
+    ul li{ margin-bottom:10px; }
+
+    h2{ color:#fff; margin-top:20px; font-size:25px; position:relative; }
+    h2::after{
+      content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background:linear-gradient(90deg, transparent, var(--gold), transparent);
+      border-radius:999px;
+    }
+
+    .image-container{ text-align:center; margin:20px 0; }
+    .image-container img{
+      max-width:100%; height:auto; border-radius:10px;
+      transition:transform .3s ease, box-shadow .3s ease;
+      box-shadow:0 6px 16px rgba(0,0,0,.35);
+    }
+    .image-container img:hover{ transform:scale(1.04); box-shadow:0 14px 28px rgba(0,0,0,.45); }
+    .caption{ margin-top:10px; font-size:14px; color:var(--muted); }
+
+    .quote{
+      padding:14px 16px; border-left:3px solid var(--gold);
+      background: rgba(212,175,55,.07); border-radius:8px; margin:16px 0;
+      color:var(--text);
+    }
+
+    .fade-in{ animation:fadeIn 2s ease-in-out; }
+    @keyframes fadeIn{ from{opacity:0} to{opacity:1} }
+    @keyframes slideIn{ from{ transform:translateY(50px); opacity:0 } to{ transform:translateY(0); opacity:1 } }
+
+    footer{
+      text-align:center; padding:10px; background-color:var(--bg); color:#fff; margin-top:20px;
+      border-top:1px solid rgba(212,175,55,.35);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+    <h1>2.11-2.12.  Социально-экономическая жизнь в период Аштарханидов</h1>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Облик эпохи</h2>
+      <p>Время Аштарханидов — это продолжение хозяйственных практик периода шейбанидов с усилением аграрного сектора, ремёсел и караванной торговли. Правители покровительствуют науке, искусству и архитектуре — несмотря на колебания политической стабильности.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K1.png" alt="Городская жизнь и базары эпохи Аштарханидов" title="Городская жизнь и базары">
+        <div class="caption">Городской рынок — центр обмена, ремёсел и новостей</div>
+      </div>
+
+      <div class="quote">
+        <strong>Имамкули-хан</strong> лично контролировал исполнение указов; по ночам инкогнито обходил рынки и махалли, чтобы знать реальное положение дел. В годы его правления не было восстаний.
+      </div>
+    </section>
+
+    <section>
+      <h2>Занятость и сельское хозяйство</h2>
+      <p>Развиваются все отрасли земледелия: зерноводство, хлопководство, шелководство, садоводство. Ключевые культуры — пшеница (20+ сортов), рис, хлопок, кукуруза, ячмень, просо, табак, чечевица; овощи — лук, морковь, редька, репа, свёкла, тыква; масличные — кунжут, лён; красильные растения — раён, подсолнечник, кирмиз и др.</p>
+      <p>Скотоводство — важная опора хозяйства: верблюды, лошади, каракулевые овцы (у одного лишь Надира Мухаммада — до 600 верблюдов, 8000 лошадей, 80 000 овец).</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K2.png" alt="Орошение и посевы" title="Поливные системы и поля">
+        <div class="caption">Орошение и многокультурье — ключ к стабильным урожаям</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Землевладение и аренда</h2>
+      <p>Государственный земельный фонд расширяется. Земли выдаются в форме <em>суюргала, тиюльни, икты, танхо</em> светским и религиозным служилым. Большая часть крестьян, не имеющих собственной земли, арендует наделы для пропитания.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K3.png" alt="Земельные отношения: формы держаний" title="Система держаний">
+        <div class="caption">Многообразие форм держаний и рост аренды</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ремёсла и рынки</h2>
+      <p>Активно растут: ткачество, столярное дело, кожевенное и кузнечное ремесло, оружейное и ювелирное производство, гончарство. Товары идут на внутренние и внешние рынки; города и караван-сараи становятся узлами распределения.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K4.png" alt="Мастерские ткачей, кузнецов и ювелиров" title="Ремесленные мастерские">
+        <div class="caption">От ткани до клинка: номенклатура ремёсел эпохи</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Деньги и финансы</h2>
+      <p>В обращении остаются медные, серебряные и золотые монеты, закреплённые реформой Абдулла-хана II при Шейбанидах. Со второй половины XVII века серебряное содержание <strong>серебряных монет</strong> постепенно снижается (на 5–10 % при каждом выпуске), что при политической нестабильности истощает казну.</p>
+      <p><strong>Реформа 1708 года</strong> при Убайдулла-хане: чекан новой «основной монеты» с четвертью «серебряного состава»; фактически доля серебра — около 9 % против прежних ≈35 %, но стоимость приравнена к старой. Это вызвало резкое недовольство торговцев и горожан и привело к подавленному восстанию.</p>
+      <p>В XVIII веке начинается регулярная чеканка <strong>золотых монет (ашрафи)</strong>: 1 ашрафи = 50–80 серебряных монет.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K5.png" alt="Монетная чеканка: серебро и ашрафи" title="Монетная чеканка">
+        <div class="caption">Девальвация содержания серебра и появление ашрафи</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Налоги и право</h2>
+      <p>Сохраняются налоги и повинности: <em>харадж (мол), ушр, таноб, алаф, закят</em> и др. Право собственности, брак и семья, преступления и наказания, судопроизводство регулируются нормами <strong>шариата</strong>.</p>
+      <p>Важный источник земельного права — сборник <strong>«Бухарские земельные документы»</strong>, охватывающий обмен вакфных земель, частную собственность, хранение зерновых запасов и другие земельные отношения.</p>
+    </section>
+
+    <section>
+      <h2>Внешние связи и «окно возможностей»</h2>
+      <p>К началу XVIII века международный авторитет государства ослабевает: внешние контакты во многом ограничены Хорасаном и связями с кочевниками Севера. В это время Европа ускоряется в науке, технике и военном деле — от гидравлики и машин до новых технологий. Практика включения в мировое <em>политико-экономическое и научно-культурное пространство</em> у аштарханидских элит остаётся сдержанной, что ведёт к технологическому отставанию.</p>
+
+      <div class="image-container fade-in">
+        <img src="./img/K6.png" alt="Караванные маршруты и меняющаяся глобальная карта" title="Торговые пути">
+        <div class="caption">Великий шёлковый путь ещё жив, но глобальные потоки уже смещаются</div>
+      </div>
+    </section>
+
+
+  </div>
+
+  <footer>
+    &copy; 2025–2026 Блочный проект GPT/Leader — Социально-экономическая жизнь в эпоху Аштарханидов
+  </footer>
+</body>
+</html>
+
+
+
